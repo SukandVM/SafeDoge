@@ -9,6 +9,7 @@ import * as Location from 'expo-location'
 import { Ionicons } from '@expo/vector-icons'
 import firestore from '@react-native-firebase/firestore'
 import { colors } from '../lib/theme'
+import { mlog } from '../lib/logger'
 import { riskToColor, riskLevel, RISK_LEGEND, hexWithAlpha } from '../lib/risk'
 import { fetchNearbyStreets } from '../lib/overpass'
 
@@ -53,10 +54,22 @@ export default function MapScreen() {
       .onSnapshot(
         snap => {
           const list = snap.docs.map(d => ({ id: d.id, ...d.data() }))
+          const withCoords = list.filter(i => i.latitude != null && i.longitude != null).length
+          mlog('MAP-READ', 'FIRESTORE_RECV', {
+            count: list.length,
+            withCoords,
+            ids: list.map(i => i.id),
+            sample: list[0] ? {
+              lat: list[0].latitude, lng: list[0].longitude,
+              riskScore: list[0].riskScore, aiStatus: list[0].aiStatus,
+              breed: list[0].breed, emotion: list[0].emotion,
+            } : null,
+          })
           setIncidents(list)
           setLoading(false)
         },
         err => {
+          mlog('MAP-READ', 'FIRESTORE_ERROR', { message: err?.message })
           console.warn('Incidents stream failed:', err?.message)
           setLoading(false)
         },
@@ -85,6 +98,12 @@ export default function MapScreen() {
       .slice(0, MAX_STREET_INCIDENTS)
 
     setStreetBusy(true)
+    const aggStart = Date.now()
+    mlog('MAP-STREET', 'AGG_START', {
+      incidentCount: incidents.length,
+      cappedTo: Math.min(nearby.length, MAX_STREET_INCIDENTS),
+      regionCenter: { latitude: region.latitude, longitude: region.longitude },
+    })
     try {
       const results = await Promise.all(nearby.map(async inc => {
         try {
@@ -94,6 +113,9 @@ export default function MapScreen() {
           )
           const score = inc.riskScore ?? 50
           const color = riskToColor(score)
+          mlog('MAP-STREET', 'STREET_BATCH', {
+            incidentId: inc.id, riskScore: score, color, roadCount: roads.length,
+          })
           return roads.map(st => ({ ...st, riskScore: score, color }))
         } catch {
           return []
@@ -118,6 +140,11 @@ export default function MapScreen() {
         }
       }
       setStreets([...map.values()])
+      mlog('MAP-STREET', 'AGG_DONE', {
+        uniqueStreets: map.size,
+        maxRisk: [...map.values()].reduce((m, s) => Math.max(m, s.riskScore ?? 0), 0),
+        latencyMs: Date.now() - aggStart,
+      })
     } finally {
       setStreetBusy(false)
     }
@@ -126,6 +153,7 @@ export default function MapScreen() {
   useEffect(() => { refreshStreets() }, [refreshStreets])
 
   const goToIncident = (inc) => {
+    mlog('MAP-UI', 'FOCUS', { incidentId: inc.id, latitude: inc.latitude, longitude: inc.longitude })
     setFocusIncident(inc.id)
     mapRef.current?.animateToRegion({
       latitude: inc.latitude,

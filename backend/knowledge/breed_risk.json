@@ -1,0 +1,1154 @@
+[
+  {
+    "breed": "afghan_hound",
+    "display_name": "Afghan hound",
+    "risk_score": 35,
+    "temperament": "Independent and scent-driven; typically non-confrontational with people.",
+    "bite_force_psi": null,
+    "stray_likelihood": "high",
+    "safety_note": "Common as strays in rural areas. Usually avoids people; do not chase."
+  },
+  {
+    "breed": "african_hunting_dog",
+    "display_name": "African hunting dog",
+    "risk_score": 55,
+    "temperament": "Wild pack-hunting canid; not domesticated.",
+    "bite_force_psi": null,
+    "stray_likelihood": "low",
+    "safety_note": "Wild animal. Observe from far distance only."
+  },
+  {
+    "breed": "airedale",
+    "display_name": "Airedale",
+    "risk_score": 45,
+    "temperament": "Feisty and tenacious; temperament varies widely by individual and socialization.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Terriers can be reactive when cornered. Give space and avoid sudden moves."
+  },
+  {
+    "breed": "american_staffordshire_terrier",
+    "display_name": "American Staffordshire terrier",
+    "risk_score": 75,
+    "temperament": "Muscular and tenacious; dog-aggression documented, people behavior varies.",
+    "bite_force_psi": 235,
+    "stray_likelihood": "medium",
+    "safety_note": "Powerful jaws. Risk depends heavily on individual history."
+  },
+  {
+    "breed": "appenzeller",
+    "display_name": "Appenzeller",
+    "risk_score": 40,
+    "temperament": "Smart and energetic; may nip at heels or herd moving people and children.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "May chase joggers or cyclists. Stand still and avoid running."
+  },
+  {
+    "breed": "australian_terrier",
+    "display_name": "Australian terrier",
+    "risk_score": 45,
+    "temperament": "Feisty and tenacious; temperament varies widely by individual and socialization.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Terriers can be reactive when cornered. Give space and avoid sudden moves."
+  },
+  {
+    "breed": "bedlington_terrier",
+    "display_name": "Bedlington terrier",
+    "risk_score": 45,
+    "temperament": "Feisty and tenacious; temperament varies widely by individual and socialization.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Terriers can be reactive when cornered. Give space and avoid sudden moves."
+  },
+  {
+    "breed": "bernese_mountain_dog",
+    "display_name": "Bernese mountain dog",
+    "risk_score": 50,
+    "temperament": "Strong working breed; behavior depends heavily on training and socialization.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Powerful animal. Observe from distance before deciding to approach."
+  },
+  {
+    "breed": "blenheim_spaniel",
+    "display_name": "Blenheim spaniel",
+    "risk_score": 30,
+    "temperament": "Generally friendly and social; usually approachable but may startle.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Usually low risk, but a frightened stray of any breed can bite."
+  },
+  {
+    "breed": "border_collie",
+    "display_name": "Border collie",
+    "risk_score": 40,
+    "temperament": "Smart and energetic; may nip at heels or herd moving people and children.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "May chase joggers or cyclists. Stand still and avoid running."
+  },
+  {
+    "breed": "border_terrier",
+    "display_name": "Border terrier",
+    "risk_score": 45,
+    "temperament": "Feisty and tenacious; temperament varies widely by individual and socialization.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Terriers can be reactive when cornered. Give space and avoid sudden moves."
+  },
+  {
+    "breed": "boston_bull",
+    "display_name": "Boston bull",
+    "risk_score": 25,
+    "temperament": "Bred for companionship; usually sociable and low risk.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Typically approachable, but any stray may be fearful. Move slowly."
+  },
+  {
+    "breed": "bouvier_des_flandres",
+    "display_name": "Bouvier des Flandres",
+    "risk_score": 40,
+    "temperament": "Smart and energetic; may nip at heels or herd moving people and children.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "May chase joggers or cyclists. Stand still and avoid running."
+  },
+  {
+    "breed": "brabancon_griffon",
+    "display_name": "Brabancon griffon",
+    "risk_score": 25,
+    "temperament": "Small companion breed; may bark or nip when frightened but low physical risk.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Low physical danger, but frightened small dogs still bite. Let it come to you."
+  },
+  {
+    "breed": "brittany_spaniel",
+    "display_name": "Brittany spaniel",
+    "risk_score": 30,
+    "temperament": "Generally friendly and social; usually approachable but may startle.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Usually low risk, but a frightened stray of any breed can bite."
+  },
+  {
+    "breed": "cardigan",
+    "display_name": "Cardigan",
+    "risk_score": 40,
+    "temperament": "Smart and energetic; may nip at heels or herd moving people and children.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "May chase joggers or cyclists. Stand still and avoid running."
+  },
+  {
+    "breed": "chesapeake_bay_retriever",
+    "display_name": "Chesapeake Bay retriever",
+    "risk_score": 25,
+    "temperament": "Friendly, eager to please and generally safe around strangers.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Typically low risk. Still assess body language before approaching."
+  },
+  {
+    "breed": "chihuahua",
+    "display_name": "Chihuahua",
+    "risk_score": 15,
+    "temperament": "Tiny but bold; notorious for fear-biting strangers.",
+    "bite_force_psi": null,
+    "stray_likelihood": "high",
+    "safety_note": "Bites are minor but frequent. Do not loom over it."
+  },
+  {
+    "breed": "dandie_dinmont",
+    "display_name": "Dandie Dinmont",
+    "risk_score": 45,
+    "temperament": "Feisty and tenacious; temperament varies widely by individual and socialization.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Terriers can be reactive when cornered. Give space and avoid sudden moves."
+  },
+  {
+    "breed": "doberman",
+    "display_name": "Doberman",
+    "risk_score": 68,
+    "temperament": "Alert guard dog; fast, loyal and protective of its area.",
+    "bite_force_psi": 229,
+    "stray_likelihood": "low",
+    "safety_note": "Guarding instinct is strong. Back away slowly if it postures."
+  },
+  {
+    "breed": "english_foxhound",
+    "display_name": "English foxhound",
+    "risk_score": 35,
+    "temperament": "Independent and scent-driven; typically non-confrontational with people.",
+    "bite_force_psi": null,
+    "stray_likelihood": "high",
+    "safety_note": "Common as strays in rural areas. Usually avoids people; do not chase."
+  },
+  {
+    "breed": "english_setter",
+    "display_name": "English setter",
+    "risk_score": 30,
+    "temperament": "Generally friendly and social; usually approachable but may startle.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Usually low risk, but a frightened stray of any breed can bite."
+  },
+  {
+    "breed": "english_springer",
+    "display_name": "English springer",
+    "risk_score": 30,
+    "temperament": "Generally friendly and social; usually approachable but may startle.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Usually low risk, but a frightened stray of any breed can bite."
+  },
+  {
+    "breed": "entlebucher",
+    "display_name": "EntleBucher",
+    "risk_score": 40,
+    "temperament": "Smart and energetic; may nip at heels or herd moving people and children.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "May chase joggers or cyclists. Stand still and avoid running."
+  },
+  {
+    "breed": "eskimo_dog",
+    "display_name": "Eskimo dog",
+    "risk_score": 55,
+    "temperament": "Primitive or aboriginal type; independent, wary of strangers, low tolerance for handling.",
+    "bite_force_psi": null,
+    "stray_likelihood": "high",
+    "safety_note": "Wary and quick to flee or snap. Do not attempt to touch."
+  },
+  {
+    "breed": "french_bulldog",
+    "display_name": "French bulldog",
+    "risk_score": 15,
+    "temperament": "Bred for companionship; usually sociable and low risk.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Typically approachable, but any stray may be fearful. Move slowly."
+  },
+  {
+    "breed": "german_shepherd",
+    "display_name": "German shepherd",
+    "risk_score": 65,
+    "temperament": "Highly intelligent police/military breed; protective and territorial.",
+    "bite_force_psi": 238,
+    "stray_likelihood": "high",
+    "safety_note": "Common as strays. Territorial behavior likely; keep distance."
+  },
+  {
+    "breed": "german_short_haired_pointer",
+    "display_name": "German short-haired pointer",
+    "risk_score": 35,
+    "temperament": "High-energy hunting dog; excitable but people-friendly.",
+    "bite_force_psi": null,
+    "stray_likelihood": "low",
+    "safety_note": "Jumping and mouthing likely; aggression unlikely."
+  },
+  {
+    "breed": "gordon_setter",
+    "display_name": "Gordon setter",
+    "risk_score": 30,
+    "temperament": "Generally friendly and social; usually approachable but may startle.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Usually low risk, but a frightened stray of any breed can bite."
+  },
+  {
+    "breed": "great_dane",
+    "display_name": "Great Dane",
+    "risk_score": 48,
+    "temperament": "Gentle giant; friendly but can knock people down by size alone.",
+    "bite_force_psi": null,
+    "stray_likelihood": "low",
+    "safety_note": "Low aggression but high knockdown risk for children."
+  },
+  {
+    "breed": "great_pyrenees",
+    "display_name": "Great Pyrenees",
+    "risk_score": 50,
+    "temperament": "Strong working breed; behavior depends heavily on training and socialization.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Powerful animal. Observe from distance before deciding to approach."
+  },
+  {
+    "breed": "greater_swiss_mountain_dog",
+    "display_name": "Greater Swiss Mountain dog",
+    "risk_score": 50,
+    "temperament": "Strong working breed; behavior depends heavily on training and socialization.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Powerful animal. Observe from distance before deciding to approach."
+  },
+  {
+    "breed": "ibizan_hound",
+    "display_name": "Ibizan hound",
+    "risk_score": 35,
+    "temperament": "Independent and scent-driven; typically non-confrontational with people.",
+    "bite_force_psi": null,
+    "stray_likelihood": "high",
+    "safety_note": "Common as strays in rural areas. Usually avoids people; do not chase."
+  },
+  {
+    "breed": "irish_setter",
+    "display_name": "Irish setter",
+    "risk_score": 30,
+    "temperament": "Generally friendly and social; usually approachable but may startle.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Usually low risk, but a frightened stray of any breed can bite."
+  },
+  {
+    "breed": "irish_terrier",
+    "display_name": "Irish terrier",
+    "risk_score": 45,
+    "temperament": "Feisty and tenacious; temperament varies widely by individual and socialization.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Terriers can be reactive when cornered. Give space and avoid sudden moves."
+  },
+  {
+    "breed": "irish_water_spaniel",
+    "display_name": "Irish water spaniel",
+    "risk_score": 30,
+    "temperament": "Generally friendly and social; usually approachable but may startle.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Usually low risk, but a frightened stray of any breed can bite."
+  },
+  {
+    "breed": "irish_wolfhound",
+    "display_name": "Irish wolfhound",
+    "risk_score": 50,
+    "temperament": "Independent and scent-driven; typically non-confrontational with people.",
+    "bite_force_psi": null,
+    "stray_likelihood": "high",
+    "safety_note": "Common as strays in rural areas. Usually avoids people; do not chase."
+  },
+  {
+    "breed": "italian_greyhound",
+    "display_name": "Italian greyhound",
+    "risk_score": 35,
+    "temperament": "Independent and scent-driven; typically non-confrontational with people.",
+    "bite_force_psi": null,
+    "stray_likelihood": "high",
+    "safety_note": "Common as strays in rural areas. Usually avoids people; do not chase."
+  },
+  {
+    "breed": "japanese_spaniel",
+    "display_name": "Japanese spaniel",
+    "risk_score": 25,
+    "temperament": "Small companion breed; may bark or nip when frightened but low physical risk.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Low physical danger, but frightened small dogs still bite. Let it come to you."
+  },
+  {
+    "breed": "kerry_blue_terrier",
+    "display_name": "Kerry blue terrier",
+    "risk_score": 45,
+    "temperament": "Feisty and tenacious; temperament varies widely by individual and socialization.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Terriers can be reactive when cornered. Give space and avoid sudden moves."
+  },
+  {
+    "breed": "labrador_retriever",
+    "display_name": "Labrador retriever",
+    "risk_score": 35,
+    "temperament": "The classic friendly dog; outgoing and highly social.",
+    "bite_force_psi": null,
+    "stray_likelihood": "high",
+    "safety_note": "Very likely safe. Still confirm with calm body language."
+  },
+  {
+    "breed": "lakeland_terrier",
+    "display_name": "Lakeland terrier",
+    "risk_score": 45,
+    "temperament": "Feisty and tenacious; temperament varies widely by individual and socialization.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Terriers can be reactive when cornered. Give space and avoid sudden moves."
+  },
+  {
+    "breed": "leonberg",
+    "display_name": "Leonberg",
+    "risk_score": 50,
+    "temperament": "Strong working breed; behavior depends heavily on training and socialization.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Powerful animal. Observe from distance before deciding to approach."
+  },
+  {
+    "breed": "lhasa",
+    "display_name": "Lhasa",
+    "risk_score": 25,
+    "temperament": "Small companion breed; may bark or nip when frightened but low physical risk.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Low physical danger, but frightened small dogs still bite. Let it come to you."
+  },
+  {
+    "breed": "maltese_dog",
+    "display_name": "Maltese dog",
+    "risk_score": 10,
+    "temperament": "Small companion breed; may bark or nip when frightened but low physical risk.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Low physical danger, but frightened small dogs still bite. Let it come to you."
+  },
+  {
+    "breed": "mexican_hairless",
+    "display_name": "Mexican hairless",
+    "risk_score": 55,
+    "temperament": "Primitive or aboriginal type; independent, wary of strangers, low tolerance for handling.",
+    "bite_force_psi": null,
+    "stray_likelihood": "high",
+    "safety_note": "Wary and quick to flee or snap. Do not attempt to touch."
+  },
+  {
+    "breed": "newfoundland",
+    "display_name": "Newfoundland",
+    "risk_score": 50,
+    "temperament": "Strong working breed; behavior depends heavily on training and socialization.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Powerful animal. Observe from distance before deciding to approach."
+  },
+  {
+    "breed": "norfolk_terrier",
+    "display_name": "Norfolk terrier",
+    "risk_score": 45,
+    "temperament": "Feisty and tenacious; temperament varies widely by individual and socialization.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Terriers can be reactive when cornered. Give space and avoid sudden moves."
+  },
+  {
+    "breed": "norwegian_elkhound",
+    "display_name": "Norwegian elkhound",
+    "risk_score": 55,
+    "temperament": "Primitive or aboriginal type; independent, wary of strangers, low tolerance for handling.",
+    "bite_force_psi": null,
+    "stray_likelihood": "high",
+    "safety_note": "Wary and quick to flee or snap. Do not attempt to touch."
+  },
+  {
+    "breed": "norwich_terrier",
+    "display_name": "Norwich terrier",
+    "risk_score": 45,
+    "temperament": "Feisty and tenacious; temperament varies widely by individual and socialization.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Terriers can be reactive when cornered. Give space and avoid sudden moves."
+  },
+  {
+    "breed": "old_english_sheepdog",
+    "display_name": "Old English sheepdog",
+    "risk_score": 40,
+    "temperament": "Smart and energetic; may nip at heels or herd moving people and children.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "May chase joggers or cyclists. Stand still and avoid running."
+  },
+  {
+    "breed": "pekinese",
+    "display_name": "Pekinese",
+    "risk_score": 8,
+    "temperament": "Small companion breed; may bark or nip when frightened but low physical risk.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Low physical danger, but frightened small dogs still bite. Let it come to you."
+  },
+  {
+    "breed": "pembroke",
+    "display_name": "Pembroke",
+    "risk_score": 40,
+    "temperament": "Smart and energetic; may nip at heels or herd moving people and children.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "May chase joggers or cyclists. Stand still and avoid running."
+  },
+  {
+    "breed": "pomeranian",
+    "display_name": "Pomeranian",
+    "risk_score": 12,
+    "temperament": "Small companion breed; may bark or nip when frightened but low physical risk.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Low physical danger, but frightened small dogs still bite. Let it come to you."
+  },
+  {
+    "breed": "rhodesian_ridgeback",
+    "display_name": "Rhodesian ridgeback",
+    "risk_score": 35,
+    "temperament": "Bred to face lions; independent, strong prey drive.",
+    "bite_force_psi": null,
+    "stray_likelihood": "low",
+    "safety_note": "Prey drive can target small pets. Keep pets secured nearby."
+  },
+  {
+    "breed": "rottweiler",
+    "display_name": "Rottweiler",
+    "risk_score": 72,
+    "temperament": "Confident guardian; loyal to family but aloof with strangers.",
+    "bite_force_psi": 328,
+    "stray_likelihood": "medium",
+    "safety_note": "Among the strongest bites of common breeds. Never corner or stare down."
+  },
+  {
+    "breed": "saint_bernard",
+    "display_name": "Saint Bernard",
+    "risk_score": 50,
+    "temperament": "Gentle rescue breed; calm and tolerant.",
+    "bite_force_psi": null,
+    "stray_likelihood": "low",
+    "safety_note": "Very low risk. Approach calmly if it seems lost."
+  },
+  {
+    "breed": "saluki",
+    "display_name": "Saluki",
+    "risk_score": 35,
+    "temperament": "Independent and scent-driven; typically non-confrontational with people.",
+    "bite_force_psi": null,
+    "stray_likelihood": "high",
+    "safety_note": "Common as strays in rural areas. Usually avoids people; do not chase."
+  },
+  {
+    "breed": "samoyed",
+    "display_name": "Samoyed",
+    "risk_score": 35,
+    "temperament": "Strong working breed; behavior depends heavily on training and socialization.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Powerful animal. Observe from distance before deciding to approach."
+  },
+  {
+    "breed": "scotch_terrier",
+    "display_name": "Scotch terrier",
+    "risk_score": 45,
+    "temperament": "Feisty and tenacious; temperament varies widely by individual and socialization.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Terriers can be reactive when cornered. Give space and avoid sudden moves."
+  },
+  {
+    "breed": "scottish_deerhound",
+    "display_name": "Scottish deerhound",
+    "risk_score": 35,
+    "temperament": "Independent and scent-driven; typically non-confrontational with people.",
+    "bite_force_psi": null,
+    "stray_likelihood": "high",
+    "safety_note": "Common as strays in rural areas. Usually avoids people; do not chase."
+  },
+  {
+    "breed": "sealyham_terrier",
+    "display_name": "Sealyham terrier",
+    "risk_score": 45,
+    "temperament": "Feisty and tenacious; temperament varies widely by individual and socialization.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Terriers can be reactive when cornered. Give space and avoid sudden moves."
+  },
+  {
+    "breed": "shetland_sheepdog",
+    "display_name": "Shetland sheepdog",
+    "risk_score": 40,
+    "temperament": "Smart and energetic; may nip at heels or herd moving people and children.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "May chase joggers or cyclists. Stand still and avoid running."
+  },
+  {
+    "breed": "shih_tzu",
+    "display_name": "Shih-Tzu",
+    "risk_score": 10,
+    "temperament": "Small companion breed; may bark or nip when frightened but low physical risk.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Low physical danger, but frightened small dogs still bite. Let it come to you."
+  },
+  {
+    "breed": "siberian_husky",
+    "display_name": "Siberian husky",
+    "risk_score": 55,
+    "temperament": "Friendly escape artist; high prey drive toward cats and small animals.",
+    "bite_force_psi": null,
+    "stray_likelihood": "high",
+    "safety_note": "Very common as strays. Usually people-friendly; secure small pets."
+  },
+  {
+    "breed": "staffordshire_bullterrier",
+    "display_name": "Staffordshire bullterrier",
+    "risk_score": 70,
+    "temperament": "Strong and stubborn; often affectionate with people but animal-aggressive.",
+    "bite_force_psi": 235,
+    "stray_likelihood": "medium",
+    "safety_note": "Treat with caution until behavior is clearly friendly."
+  },
+  {
+    "breed": "sussex_spaniel",
+    "display_name": "Sussex spaniel",
+    "risk_score": 30,
+    "temperament": "Generally friendly and social; usually approachable but may startle.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Usually low risk, but a frightened stray of any breed can bite."
+  },
+  {
+    "breed": "tibetan_mastiff",
+    "display_name": "Tibetan mastiff",
+    "risk_score": 65,
+    "temperament": "Nocturnal guardian of Himalayan livestock; extremely territorial.",
+    "bite_force_psi": null,
+    "stray_likelihood": "low",
+    "safety_note": "Serious guardian instincts. Avoid entirely at night."
+  },
+  {
+    "breed": "tibetan_terrier",
+    "display_name": "Tibetan terrier",
+    "risk_score": 45,
+    "temperament": "Feisty and tenacious; temperament varies widely by individual and socialization.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Terriers can be reactive when cornered. Give space and avoid sudden moves."
+  },
+  {
+    "breed": "walker_hound",
+    "display_name": "Walker hound",
+    "risk_score": 35,
+    "temperament": "Independent and scent-driven; typically non-confrontational with people.",
+    "bite_force_psi": null,
+    "stray_likelihood": "high",
+    "safety_note": "Common as strays in rural areas. Usually avoids people; do not chase."
+  },
+  {
+    "breed": "weimaraner",
+    "display_name": "Weimaraner",
+    "risk_score": 35,
+    "temperament": "Active outdoor breed; generally friendly but high energy.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "High energy can look alarming. Calm behavior and stillness help."
+  },
+  {
+    "breed": "welsh_springer_spaniel",
+    "display_name": "Welsh springer spaniel",
+    "risk_score": 30,
+    "temperament": "Generally friendly and social; usually approachable but may startle.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Usually low risk, but a frightened stray of any breed can bite."
+  },
+  {
+    "breed": "west_highland_white_terrier",
+    "display_name": "West Highland white terrier",
+    "risk_score": 45,
+    "temperament": "Feisty and tenacious; temperament varies widely by individual and socialization.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Terriers can be reactive when cornered. Give space and avoid sudden moves."
+  },
+  {
+    "breed": "yorkshire_terrier",
+    "display_name": "Yorkshire terrier",
+    "risk_score": 12,
+    "temperament": "Small companion breed; may bark or nip when frightened but low physical risk.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Low physical danger, but frightened small dogs still bite. Let it come to you."
+  },
+  {
+    "breed": "affenpinscher",
+    "display_name": "affenpinscher",
+    "risk_score": 25,
+    "temperament": "Small companion breed; may bark or nip when frightened but low physical risk.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Low physical danger, but frightened small dogs still bite. Let it come to you."
+  },
+  {
+    "breed": "basenji",
+    "display_name": "basenji",
+    "risk_score": 55,
+    "temperament": "Independent 'barkless' dog; cat-like aloofness, quick to nip.",
+    "bite_force_psi": null,
+    "stray_likelihood": "low",
+    "safety_note": "Unpredictable with handling. Let it initiate contact."
+  },
+  {
+    "breed": "basset",
+    "display_name": "basset",
+    "risk_score": 35,
+    "temperament": "Independent and scent-driven; typically non-confrontational with people.",
+    "bite_force_psi": null,
+    "stray_likelihood": "high",
+    "safety_note": "Common as strays in rural areas. Usually avoids people; do not chase."
+  },
+  {
+    "breed": "beagle",
+    "display_name": "beagle",
+    "risk_score": 30,
+    "temperament": "Merry scent hound; friendly and food-motivated.",
+    "bite_force_psi": null,
+    "stray_likelihood": "high",
+    "safety_note": "Food can be used to lure at safe distance. Low bite risk."
+  },
+  {
+    "breed": "black_and_tan_coonhound",
+    "display_name": "black-and-tan coonhound",
+    "risk_score": 35,
+    "temperament": "Independent and scent-driven; typically non-confrontational with people.",
+    "bite_force_psi": null,
+    "stray_likelihood": "high",
+    "safety_note": "Common as strays in rural areas. Usually avoids people; do not chase."
+  },
+  {
+    "breed": "bloodhound",
+    "display_name": "bloodhound",
+    "risk_score": 35,
+    "temperament": "Independent and scent-driven; typically non-confrontational with people.",
+    "bite_force_psi": null,
+    "stray_likelihood": "high",
+    "safety_note": "Common as strays in rural areas. Usually avoids people; do not chase."
+  },
+  {
+    "breed": "bluetick",
+    "display_name": "bluetick",
+    "risk_score": 35,
+    "temperament": "Independent and scent-driven; typically non-confrontational with people.",
+    "bite_force_psi": null,
+    "stray_likelihood": "high",
+    "safety_note": "Common as strays in rural areas. Usually avoids people; do not chase."
+  },
+  {
+    "breed": "borzoi",
+    "display_name": "borzoi",
+    "risk_score": 35,
+    "temperament": "Independent and scent-driven; typically non-confrontational with people.",
+    "bite_force_psi": null,
+    "stray_likelihood": "high",
+    "safety_note": "Common as strays in rural areas. Usually avoids people; do not chase."
+  },
+  {
+    "breed": "boxer",
+    "display_name": "boxer",
+    "risk_score": 45,
+    "temperament": "Playful and energetic; generally friendly but jumps and mouths.",
+    "bite_force_psi": 230,
+    "stray_likelihood": "medium",
+    "safety_note": "Boisterous jumping can knock people over. Usually not aggressive."
+  },
+  {
+    "breed": "briard",
+    "display_name": "briard",
+    "risk_score": 40,
+    "temperament": "Smart and energetic; may nip at heels or herd moving people and children.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "May chase joggers or cyclists. Stand still and avoid running."
+  },
+  {
+    "breed": "bull_mastiff",
+    "display_name": "bull mastiff",
+    "risk_score": 68,
+    "temperament": "Massive estate guardian; quiet but immovable when guarding.",
+    "bite_force_psi": 305,
+    "stray_likelihood": "low",
+    "safety_note": "Size alone is a hazard. Do not attempt to restrain."
+  },
+  {
+    "breed": "cairn",
+    "display_name": "cairn",
+    "risk_score": 45,
+    "temperament": "Feisty and tenacious; temperament varies widely by individual and socialization.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Terriers can be reactive when cornered. Give space and avoid sudden moves."
+  },
+  {
+    "breed": "chow",
+    "display_name": "chow",
+    "risk_score": 60,
+    "temperament": "Aloof and dignified; famously intolerant of strangers and handling.",
+    "bite_force_psi": 220,
+    "stray_likelihood": "low",
+    "safety_note": "Unpredictable with strangers. Do not reach out to pet."
+  },
+  {
+    "breed": "clumber",
+    "display_name": "clumber",
+    "risk_score": 30,
+    "temperament": "Generally friendly and social; usually approachable but may startle.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Usually low risk, but a frightened stray of any breed can bite."
+  },
+  {
+    "breed": "cocker_spaniel",
+    "display_name": "cocker spaniel",
+    "risk_score": 28,
+    "temperament": "Generally friendly and social; usually approachable but may startle.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Usually low risk, but a frightened stray of any breed can bite."
+  },
+  {
+    "breed": "collie",
+    "display_name": "collie",
+    "risk_score": 40,
+    "temperament": "Smart and energetic; may nip at heels or herd moving people and children.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "May chase joggers or cyclists. Stand still and avoid running."
+  },
+  {
+    "breed": "curly_coated_retriever",
+    "display_name": "curly-coated retriever",
+    "risk_score": 25,
+    "temperament": "Friendly, eager to please and generally safe around strangers.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Typically low risk. Still assess body language before approaching."
+  },
+  {
+    "breed": "dhole",
+    "display_name": "dhole",
+    "risk_score": 55,
+    "temperament": "Wild Asian canid; pack hunter, avoids humans but dangerous if cornered.",
+    "bite_force_psi": null,
+    "stray_likelihood": "low",
+    "safety_note": "Wild animal. Leave the area calmly and report to authorities."
+  },
+  {
+    "breed": "dingo",
+    "display_name": "dingo",
+    "risk_score": 55,
+    "temperament": "Wild Australian canid, not a domestic dog; wary and opportunistic.",
+    "bite_force_psi": null,
+    "stray_likelihood": "high",
+    "safety_note": "Wild animal. Do not approach, feed, or turn your back on a pack."
+  },
+  {
+    "breed": "flat_coated_retriever",
+    "display_name": "flat-coated retriever",
+    "risk_score": 25,
+    "temperament": "Friendly, eager to please and generally safe around strangers.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Typically low risk. Still assess body language before approaching."
+  },
+  {
+    "breed": "giant_schnauzer",
+    "display_name": "giant schnauzer",
+    "risk_score": 50,
+    "temperament": "Strong working breed; behavior depends heavily on training and socialization.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Powerful animal. Observe from distance before deciding to approach."
+  },
+  {
+    "breed": "golden_retriever",
+    "display_name": "golden retriever",
+    "risk_score": 25,
+    "temperament": "Gentle, friendly and eager to please.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Very likely safe. Confirm calm behavior first."
+  },
+  {
+    "breed": "groenendael",
+    "display_name": "groenendael",
+    "risk_score": 40,
+    "temperament": "Smart and energetic; may nip at heels or herd moving people and children.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "May chase joggers or cyclists. Stand still and avoid running."
+  },
+  {
+    "breed": "keeshond",
+    "display_name": "keeshond",
+    "risk_score": 25,
+    "temperament": "Bred for companionship; usually sociable and low risk.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Typically approachable, but any stray may be fearful. Move slowly."
+  },
+  {
+    "breed": "kelpie",
+    "display_name": "kelpie",
+    "risk_score": 40,
+    "temperament": "Smart and energetic; may nip at heels or herd moving people and children.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "May chase joggers or cyclists. Stand still and avoid running."
+  },
+  {
+    "breed": "komondor",
+    "display_name": "komondor",
+    "risk_score": 50,
+    "temperament": "Strong working breed; behavior depends heavily on training and socialization.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Powerful animal. Observe from distance before deciding to approach."
+  },
+  {
+    "breed": "kuvasz",
+    "display_name": "kuvasz",
+    "risk_score": 50,
+    "temperament": "Strong working breed; behavior depends heavily on training and socialization.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Powerful animal. Observe from distance before deciding to approach."
+  },
+  {
+    "breed": "malamute",
+    "display_name": "malamute",
+    "risk_score": 45,
+    "temperament": "Strong working breed; behavior depends heavily on training and socialization.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Powerful animal. Observe from distance before deciding to approach."
+  },
+  {
+    "breed": "malinois",
+    "display_name": "malinois",
+    "risk_score": 60,
+    "temperament": "Intense working dog with extreme drive; police/military use.",
+    "bite_force_psi": 195,
+    "stray_likelihood": "low",
+    "safety_note": "Very fast reactions. Give wide berth."
+  },
+  {
+    "breed": "miniature_pinscher",
+    "display_name": "miniature pinscher",
+    "risk_score": 25,
+    "temperament": "Small companion breed; may bark or nip when frightened but low physical risk.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Low physical danger, but frightened small dogs still bite. Let it come to you."
+  },
+  {
+    "breed": "miniature_poodle",
+    "display_name": "miniature poodle",
+    "risk_score": 18,
+    "temperament": "Bred for companionship; usually sociable and low risk.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Typically approachable, but any stray may be fearful. Move slowly."
+  },
+  {
+    "breed": "miniature_schnauzer",
+    "display_name": "miniature schnauzer",
+    "risk_score": 45,
+    "temperament": "Feisty and tenacious; temperament varies widely by individual and socialization.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Terriers can be reactive when cornered. Give space and avoid sudden moves."
+  },
+  {
+    "breed": "otterhound",
+    "display_name": "otterhound",
+    "risk_score": 35,
+    "temperament": "Independent and scent-driven; typically non-confrontational with people.",
+    "bite_force_psi": null,
+    "stray_likelihood": "high",
+    "safety_note": "Common as strays in rural areas. Usually avoids people; do not chase."
+  },
+  {
+    "breed": "papillon",
+    "display_name": "papillon",
+    "risk_score": 10,
+    "temperament": "Small companion breed; may bark or nip when frightened but low physical risk.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Low physical danger, but frightened small dogs still bite. Let it come to you."
+  },
+  {
+    "breed": "pug",
+    "display_name": "pug",
+    "risk_score": 25,
+    "temperament": "Bred for companionship; usually sociable and low risk.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Typically approachable, but any stray may be fearful. Move slowly."
+  },
+  {
+    "breed": "redbone",
+    "display_name": "redbone",
+    "risk_score": 35,
+    "temperament": "Independent and scent-driven; typically non-confrontational with people.",
+    "bite_force_psi": null,
+    "stray_likelihood": "high",
+    "safety_note": "Common as strays in rural areas. Usually avoids people; do not chase."
+  },
+  {
+    "breed": "schipperke",
+    "display_name": "schipperke",
+    "risk_score": 25,
+    "temperament": "Bred for companionship; usually sociable and low risk.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Typically approachable, but any stray may be fearful. Move slowly."
+  },
+  {
+    "breed": "silky_terrier",
+    "display_name": "silky terrier",
+    "risk_score": 45,
+    "temperament": "Feisty and tenacious; temperament varies widely by individual and socialization.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Terriers can be reactive when cornered. Give space and avoid sudden moves."
+  },
+  {
+    "breed": "soft_coated_wheaten_terrier",
+    "display_name": "soft-coated wheaten terrier",
+    "risk_score": 45,
+    "temperament": "Feisty and tenacious; temperament varies widely by individual and socialization.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Terriers can be reactive when cornered. Give space and avoid sudden moves."
+  },
+  {
+    "breed": "standard_poodle",
+    "display_name": "standard poodle",
+    "risk_score": 22,
+    "temperament": "Bred for companionship; usually sociable and low risk.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Typically approachable, but any stray may be fearful. Move slowly."
+  },
+  {
+    "breed": "standard_schnauzer",
+    "display_name": "standard schnauzer",
+    "risk_score": 50,
+    "temperament": "Strong working breed; behavior depends heavily on training and socialization.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Powerful animal. Observe from distance before deciding to approach."
+  },
+  {
+    "breed": "toy_poodle",
+    "display_name": "toy poodle",
+    "risk_score": 12,
+    "temperament": "Small companion breed; may bark or nip when frightened but low physical risk.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Low physical danger, but frightened small dogs still bite. Let it come to you."
+  },
+  {
+    "breed": "toy_terrier",
+    "display_name": "toy terrier",
+    "risk_score": 25,
+    "temperament": "Small companion breed; may bark or nip when frightened but low physical risk.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Low physical danger, but frightened small dogs still bite. Let it come to you."
+  },
+  {
+    "breed": "vizsla",
+    "display_name": "vizsla",
+    "risk_score": 35,
+    "temperament": "Active outdoor breed; generally friendly but high energy.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "High energy can look alarming. Calm behavior and stillness help."
+  },
+  {
+    "breed": "whippet",
+    "display_name": "whippet",
+    "risk_score": 35,
+    "temperament": "Independent and scent-driven; typically non-confrontational with people.",
+    "bite_force_psi": null,
+    "stray_likelihood": "high",
+    "safety_note": "Common as strays in rural areas. Usually avoids people; do not chase."
+  },
+  {
+    "breed": "wire_haired_fox_terrier",
+    "display_name": "wire-haired fox terrier",
+    "risk_score": 45,
+    "temperament": "Feisty and tenacious; temperament varies widely by individual and socialization.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Terriers can be reactive when cornered. Give space and avoid sudden moves."
+  },
+  {
+    "breed": "akita",
+    "display_name": "Akita",
+    "risk_score": 58,
+    "temperament": "Strong working breed; behavior depends heavily on training and socialization.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Powerful animal. Observe from distance before deciding to approach."
+  },
+  {
+    "breed": "bichon_frise",
+    "display_name": "Bichon Frise",
+    "risk_score": 10,
+    "temperament": "Small companion breed; may bark or nip when frightened but low physical risk.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Low physical danger, but frightened small dogs still bite. Let it come to you."
+  },
+  {
+    "breed": "cavalier_king_charles_spaniel",
+    "display_name": "Cavalier King Charles Spaniel",
+    "risk_score": 15,
+    "temperament": "Small companion breed; may bark or nip when frightened but low physical risk.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Low physical danger, but frightened small dogs still bite. Let it come to you."
+  },
+  {
+    "breed": "chinese_shar_pei",
+    "display_name": "Chinese Shar-Pei",
+    "risk_score": 42,
+    "temperament": "Strong working breed; behavior depends heavily on training and socialization.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Powerful animal. Observe from distance before deciding to approach."
+  },
+  {
+    "breed": "dalmatian",
+    "display_name": "Dalmatian",
+    "risk_score": 40,
+    "temperament": "Active outdoor breed; generally friendly but high energy.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "High energy can look alarming. Calm behavior and stillness help."
+  },
+  {
+    "breed": "english_mastiff",
+    "display_name": "English Mastiff",
+    "risk_score": 68,
+    "temperament": "Powerful guardian breed; calm but formidable when threatened.",
+    "bite_force_psi": null,
+    "stray_likelihood": "low",
+    "safety_note": "Very large and strong. Maintain distance and do not provoke."
+  },
+  {
+    "breed": "maremma_sheepdog",
+    "display_name": "Maremma Sheepdog",
+    "risk_score": 55,
+    "temperament": "Strong working breed; behavior depends heavily on training and socialization.",
+    "bite_force_psi": null,
+    "stray_likelihood": "medium",
+    "safety_note": "Powerful animal. Observe from distance before deciding to approach."
+  },
+  {
+    "breed": "mastiff",
+    "display_name": "Mastiff",
+    "risk_score": 70,
+    "temperament": "Powerful guardian breed; calm but formidable when threatened.",
+    "bite_force_psi": null,
+    "stray_likelihood": "low",
+    "safety_note": "Very large and strong. Maintain distance and do not provoke."
+  }
+]

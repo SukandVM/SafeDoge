@@ -1,0 +1,29 @@
+# ── SafeDoge backend — Phase 1 (model serving + risk scoring) ──
+# Install:  pip install -r requirements.txt
+# Runtime:  Python 3.11 (Render default, onnxruntime CPU compatible)
+
+# Web framework + server
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+
+# Model inference (ONNX Runtime CPU — ~50MB, no torch needed)
+onnxruntime==1.20.1
+numpy==1.26.4
+pillow==11.1.0
+
+# HTTP client (download Cloudinary images) + validation + env
+httpx==0.28.1
+pydantic==2.10.4
+python-dotenv==1.0.1
+
+# ── Phase 2 (RAG + Firestore + rate limiting) ──
+# Uncomment when starting Phase 2.
+# asyncpg==0.30.0            # PostgreSQL + pgvector driver
+# google-generativeai==0.8.4 # Gemini 1.5 Flash (reasoning + embeddings)
+# firebase-admin==6.5.0       # Firestore writes from backend
+# slowapi==0.1.9              # IP rate limiting
+
+# ── Dev / test only ──
+# pytest==8.3.4
+# pytest-asyncio==0.25.0
+# ruff==0.8.4

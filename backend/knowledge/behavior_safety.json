@@ -1,0 +1,34 @@
+[
+  {
+    "emotion": "angry",
+    "display_name": "Angry / Aggressive",
+    "visual_signals": "Baring teeth, raised hackles, stiff rigid body, hard stare, growling, ears pinned forward or flat back.",
+    "risk_score": 90,
+    "recommended_action": "Do not approach. Avoid eye contact, back away slowly without turning your back, and leave the area.",
+    "explanation": "An angry dog is signaling it may bite to defend itself, its territory, or its pack. Any approach escalates the threat."
+  },
+  {
+    "emotion": "happy",
+    "display_name": "Happy / Friendly",
+    "visual_signals": "Loose wagging body, soft eyes, relaxed open mouth, play bow, approaching with wiggly gait.",
+    "risk_score": 15,
+    "recommended_action": "Likely safe to approach slowly. Let the dog sniff your closed hand first; avoid looming overhead.",
+    "explanation": "A happy dog with loose body language is signaling friendliness. Standard caution still applies with any stray."
+  },
+  {
+    "emotion": "sad",
+    "display_name": "Sad / Fearful",
+    "visual_signals": "Cowering, tucked tail, lowered head, avoiding gaze, trembling, trying to hide or withdraw.",
+    "risk_score": 30,
+    "recommended_action": "Do not corner. Crouch sideways at a distance, speak softly, and let the dog choose to approach.",
+    "explanation": "Fearful dogs bite out of panic, not malice. Most stray bites come from fear — patience and space prevent them."
+  },
+  {
+    "emotion": "relaxed",
+    "display_name": "Relaxed / Calm",
+    "visual_signals": "Neutral posture, soft ears, slow blinking, lying down or sitting calmly, normal breathing.",
+    "risk_score": 10,
+    "recommended_action": "Lowest risk state. Approach calmly from the side if needed, e.g. to check for a collar or tags.",
+    "explanation": "A relaxed dog is not perceiving a threat. This is the safest state for rescue, checking tags, or offering water."
+  }
+]

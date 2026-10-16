@@ -9,6 +9,8 @@ import * as ImagePicker from 'expo-image-picker'
 import * as Location from 'expo-location'
 import { Ionicons } from '@expo/vector-icons'
 import { uploadToCloudinary } from '../lib/cloudinary'
+import { analyzeImage, isBackendConfigured } from '../lib/api'
+import { mlog } from '../lib/logger'
 import { riskToColor, riskLevel, localRiskScore } from '../lib/risk'
 import firestore from '@react-native-firebase/firestore'
 import { useAuth } from '../hooks/useAuth'
@@ -110,7 +112,11 @@ export default function UploadScreen() {
     }
   }
 
-  // ── Submit ────────────────────────────────────────────────────
+  // ── Submit: Cloudinary -> backend AI risk -> Firestore ──────
+  // Photo bytes go to Cloudinary; the public URL goes to the local
+  // backend which computes breed/emotion/risk and sends it back.
+  // If the backend is unreachable, fall back to on-device scoring
+  // so the report is never lost (aiStatus tracks which path ran).
   async function submit() {
     if (!user)               { Alert.alert('Not signed in'); return }
     if (photos.length === 0) { Alert.alert('Add at least one photo'); return }
@@ -118,16 +124,56 @@ export default function UploadScreen() {
 
     setUploading(true)
     setProgress(5)
+    const started = Date.now()
 
     try {
       const urls = []
       for (let i = 0; i < photos.length; i++) {
+        mlog('UPLOAD', 'CLOUDINARY_SEND', { index: i + 1, total: photos.length })
         urls.push(await uploadPhoto(photos[i], i, photos.length))
       }
+      mlog('UPLOAD', 'CLOUDINARY_DONE', { photoCount: urls.length, photoUrl: urls[0] })
       setProgress(80)
 
-      const risk = computeRisk()
+      // ── Backend AI risk (cover photo only for MVP latency) ──
+      let risk
+      let ai = null
+      let aiStatus = 'local-fallback'
+      let aiError = null
+      const parsedCount = dogCount ? parseInt(dogCount, 10) : null
+
+      if (isBackendConfigured()) {
+        setProgress(84)
+        try {
+          ai = await analyzeImage(urls[0], behavior, parsedCount)
+          risk = {
+            risk_score: ai.risk_score,
+            risk_level: ai.risk_level,
+            color:      ai.risk_color,
+          }
+          aiStatus = 'verified'
+          setProgress(92)
+        } catch (err) {
+          aiError = err?.message || 'backend failed'
+          mlog('UPLOAD', 'ANALYZE_FALLBACK', { reason: aiError })
+          risk = computeRisk()
+        }
+      } else {
+        mlog('UPLOAD', 'ANALYZE_SKIPPED', { reason: 'EXPO_PUBLIC_BACKEND_URL missing' })
+        risk = computeRisk()
+      }
       setProgress(86)
+
+      mlog('MAP-WRITE', 'FIRESTORE_SEND', {
+        latitude: location.lat,
+        longitude: location.lng,
+        locationName: locName,
+        behavior,
+        dogCount: parsedCount,
+        riskScore: risk.risk_score,
+        aiStatus,
+        photoCount: urls.length,
+      })
 
       const docRef = await firestore().collection('incidents').add({
         reportedBy:     user.uid,
@@ -136,7 +182,7 @@ export default function UploadScreen() {
         longitude:      location.lng,
         locationName:   locName,
         behavior,
-        dogCount:       dogCount ? parseInt(dogCount) : null,
+        dogCount:       parsedCount,
         reportedAttack: attacked,
         notes:          notes.trim() || null,
         photoUrls:      urls,
@@ -144,13 +190,30 @@ export default function UploadScreen() {
         riskScore:      risk.risk_score,
         riskLevel:      risk.risk_level,
         riskColor:      risk.color,
-        detectedDogs:   dogCount ? parseInt(dogCount) : null,
+        detectedDogs:   parsedCount,
+        // ── Backend AI enrichment (null when fallback ran) ──
+        breed:            ai?.breed ?? null,
+        breedConfidence:  ai?.breed_confidence ?? null,
+        emotion:          ai?.emotion ?? null,
+        emotionConfidence: ai?.emotion_confidence ?? null,
+        aiReasoning:      ai?.reasoning ?? null,
+        aiBreakdown:      ai?.breakdown ?? null,
+        aiStatus,
+        aiError:          aiError,
+        analyzedAt:       ai ? firestore.FieldValue.serverTimestamp() : null,
         createdAt:      firestore.FieldValue.serverTimestamp(),
+      })
+
+      mlog('MAP-WRITE', 'FIRESTORE_ACK', {
+        reportId: docRef.id,
+        riskScore: risk.risk_score,
+        aiStatus,
+        latencyMs: Date.now() - started,
       })
 
       setProgress(100)
       setReportId(docRef.id)
-      setRisk(risk)
+      setRisk({ ...risk, aiStatus, breed: ai?.breed, emotion: ai?.emotion, reasoning: ai?.reasoning })
       setHistory(h => [{
         id: docRef.id, photoCount: photos.length,
         locName, behavior, riskScore: risk.risk_score,
@@ -163,6 +226,7 @@ export default function UploadScreen() {
       }).start()
 
     } catch (err) {
+      mlog('MAP-WRITE', 'FIRESTORE_ERROR', { message: err?.message })
       Alert.alert('Upload failed', err.message)
       setProgress(0)
     } finally {
@@ -202,7 +266,9 @@ export default function UploadScreen() {
                   <Text style={s.riskLvl}>  {risk.risk_level}</Text>
                 </Text>
                 <Text style={s.riskSub}>
-                  {risk.risk_score >= 80
+                  {risk.aiStatus === 'verified'
+                    ? `AI: ${risk.breed || 'dog'} · ${risk.emotion || 'unknown emotion'}`
+                    : risk.risk_score >= 80
                     ? 'Reported behavior risk: SEVERE'
                     : risk.risk_score >= 60
                       ? 'Reported behavior risk: HIGH'
@@ -212,6 +278,12 @@ export default function UploadScreen() {
                           ? 'Reported behavior risk: LOW'
                           : 'Reported behavior risk: MINIMAL'}
                 </Text>
+                <Text style={[s.riskSub, { marginTop: 2, fontWeight: '700' }]}>
+                  {risk.aiStatus === 'verified' ? '● AI verified (backend)' : '○ Offline estimate (backend unreachable)'}
+                </Text>
+                {risk.reasoning ? (
+                  <Text style={s.riskSub} numberOfLines={3}>{risk.reasoning}</Text>
+                ) : null}
               </View>
               <View style={s.riskScale}>
                 <Text style={{ color: '#22C55E', fontSize: 10 }}>●</Text>

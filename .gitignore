@@ -31,5 +31,8 @@ backend/.venv/
 backend/checkpoints/
 backend/data/
 backend/logs/
+# Backend secrets (never commit)
+backend/.env
+backend/service-account.json
 __pycache__/
 *.pyc

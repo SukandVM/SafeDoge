@@ -4,6 +4,8 @@
 // Google Maps traffic. Public API, no key required.
 // ─────────────────────────────────────────────────────────────
 
+import { mlog } from './logger'
+
 const OVERPASS_URL = 'https://overpass-api.de/api/interpreter'
 
 // Road classes Google-Maps-traffic-style tinting cares about.
@@ -20,12 +22,17 @@ export async function fetchNearbyStreets({ latitude, longitude }, radius = 350) 
 );
 out body geom;`
 
+  mlog('MAP-STREET', 'OVERPASS_SEND', { latitude, longitude, radius, queryLength: query.length })
+  const started = Date.now()
   const res = await fetch(OVERPASS_URL, {
     method: 'POST',
     headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
     body: 'data=' + encodeURIComponent(query),
   })
-  if (!res.ok) throw new Error(`Overpass error ${res.status}`)
+  if (!res.ok) {
+    mlog('MAP-STREET', 'OVERPASS_ERROR', { status: res.status })
+    throw new Error(`Overpass error ${res.status}`)
+  }
 
   const data = await res.json()
   const streets = []
@@ -38,5 +45,13 @@ out body geom;`
       coordinates: el.geometry.map(g => ({ latitude: g.lat, longitude: g.lon })),
     })
   }
+  mlog('MAP-STREET', 'OVERPASS_RECV', {
+    latitude,
+    longitude,
+    wayCount: streets.length,
+    rawElements: (data.elements || []).length,
+    firstWay: streets[0] ? { id: streets[0].id, name: streets[0].name, points: streets[0].coordinates.length } : null,
+    latencyMs: Date.now() - started,
+  })
   return streets
 }
