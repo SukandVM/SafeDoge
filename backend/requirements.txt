@@ -1,14 +1,15 @@
 # ── SafeDoge backend — Phase 1 (model serving + risk scoring) ──
 # Install:  pip install -r requirements.txt
-# Runtime:  Python 3.11 (Render default, onnxruntime CPU compatible)
+# Runtime:  Python 3.11–3.13 (Render default may be 3.13; onnxruntime pins below support it)
 
 # Web framework + server
 fastapi==0.115.6
 uvicorn[standard]==0.34.0
 
 # Model inference (ONNX Runtime CPU — ~50MB, no torch needed)
-onnxruntime==1.20.1
-numpy==1.26.4
+# Render rejects 1.20.1 on Python ≥3.12 (wheels only from 1.24.1)
+onnxruntime==1.26.0
+numpy==2.3.5
 pillow==11.1.0
 
 # HTTP client (download Cloudinary images) + validation + env
