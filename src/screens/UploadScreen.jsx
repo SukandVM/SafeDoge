@@ -9,7 +9,7 @@ import * as ImagePicker from 'expo-image-picker'
 import * as Location from 'expo-location'
 import { Ionicons } from '@expo/vector-icons'
 import { uploadToCloudinary } from '../lib/cloudinary'
-import { analyzeImage, isBackendConfigured } from '../lib/api'
+import { analyzeImage, isBackendConfigured, warmupBackend } from '../lib/api'
 import { mlog } from '../lib/logger'
 import { riskToColor, riskLevel, localRiskScore } from '../lib/risk'
 import firestore from '@react-native-firebase/firestore'
@@ -60,6 +60,12 @@ export default function UploadScreen() {
         setLocName(`${loc.coords.latitude.toFixed(4)}, ${loc.coords.longitude.toFixed(4)}`)
       }
     })()
+  }, [])
+
+  // ── Backend warm-up (hosted Render free tier sleeps) ────────
+  // Fire-and-forget on mount so the service is awake by submit time.
+  useEffect(() => {
+    if (isBackendConfigured()) warmupBackend()
   }, [])
 
   // ── Progress bar animation ────────────────────────────────────
@@ -144,6 +150,8 @@ export default function UploadScreen() {
 
       if (isBackendConfigured()) {
         setProgress(84)
+        // Non-blocking warm-up in case the service slept since mount
+        warmupBackend()
         try {
           ai = await analyzeImage(urls[0], behavior, parsedCount)
           risk = {

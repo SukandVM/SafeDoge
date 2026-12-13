@@ -247,6 +247,21 @@ Evaluate: breed Top-1/Top-5, emotion report + confusion (`sklearn.metrics`), box
 
 ## References
 
+### System-level base paper (SafeDoge is an improvement on this)
+
+- **ResQNet** — Kannan, V., Bharath, R., Anushwer, P., Geetha, R., & Anurada, T. (2026).
+  *ResQNet – Concurrent Protection to Living Things to Connect Public with NGOs.*
+  Proc. Int. Conf. on Advances in Computing Technology and Artificial Intelligence
+  (COMPUTATIA 2026), Atlantis Highlights in Intelligent Systems 18.
+  DOI: `10.2991/978-94-6239-713-2_49` — free PDF: `https://www.atlantis-press.com/article/126025711.pdf`
+  (citizen photo+GPS reports → binary CNN dog-present check 85% → nearest-NGO Twilio notify; web-only, no map, no risk score).
+  **SafeDoge improves on it by:** (1) replacing binary dog/no-dog verification with multi-task
+  breed(120)+emotion(4) → 0–100 risk scoring; (2) adding severity levels + traffic-style
+  risk-tinted OSM street map (ResQNet has no geo-visualization); (3) offline on-device fallback
+  scoring so reports are never lost (ResQNet is server-dependent); (4) native mobile app vs web form.
+
+### ML baselines and dataset papers
+
 - Stanford Dogs dataset + SIFT baseline: `http://vision.stanford.edu/aditya86/ImageNetDogs/main.html` / Khosla et al. FGVC 2011 (`people.csail.mit.edu/khosla/papers/fgvc2011.pdf`)
 - ResNet50 baseline 76.37% vs +CBAM 86.92%: `research-archive.org/index.php/rars/preprint/download/2355/3334/2954`
 - ResNet50 + bbox-crop 84.56% / 98.25% Top-5: `github.com/emaadkalantarii/Dog-Breed-Classification-Deep-Learning`
